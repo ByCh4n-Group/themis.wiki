@@ -1,0 +1,1 @@
+gavurcası bu
